@@ -8,4 +8,4 @@ Disponible en [la página del Club de Robótica](http://www.clubderobotica.com.a
 
 ## Sobre este repositorio
 
-Este repo fue migrado de un repo de Mercurial (Hg), asociado a un ChiliProject. Existe un tutorial sobre [cómo migrar](https://github.com/cdrfiuba/io-race/wiki/Home/_edit#del-chiliproject-a-github).
+Este repo fue migrado de un repo de Mercurial (Hg), asociado a un ChiliProject. Existe un tutorial sobre [cómo migrar](https://github.com/cdrfiuba/io-race/wiki#del-chiliproject-a-github).
