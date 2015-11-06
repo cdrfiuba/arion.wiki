@@ -10,6 +10,6 @@ El módulo de puente H L298 tiene 6 pines macho que van conectados por arriba. D
 
 * _Puente H_
 
-* Pines: conector motor izquierdo, conector motor derecho
+* Pines: conector motor derecho (rojo gris), conector motor izquierdo (rojo gris)
 
 * Pin: `SUPPLY VOLTAGE Vs` (batería directo; no se usa)
