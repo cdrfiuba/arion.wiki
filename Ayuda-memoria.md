@@ -6,10 +6,10 @@ El módulo de puente H L298 tiene 6 pines macho que van conectados por arriba. D
 
 * _Conectores inferiores que van enchufados a la placa principal._
 
-* Pin: `LOGIC SUPPLY VOLTAGE Vss` (viene del Arduino, y hay que enchufarlo con un cablecito)
+* Pin: `LOGIC SUPPLY VOLTAGE Vss` (recibe 5V que vienen del Arduino, y hay que enchufarlo con un cablecito)
 
 * _Puente H_
 
 * Pines: conector motor izquierdo, conector motor derecho
 
-* Pin: `SUPPLY VOLTAGE Vs` (batería directo)
+* Pin: `SUPPLY VOLTAGE Vs` (batería directo; no se usa)
