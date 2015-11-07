@@ -10,4 +10,5 @@
 
 `HG7881, velRecta 140, velCurva 210, velAfuera 50, velFreno 20, delayFreno 40, kP 1/7, kD 19 -- 15.8 seg`
 `L298, velRecta 210, velCurva 210, velAfuera 50, velFreno 40, delayFreno na, kP 1/7, kD 35 -- 17.7 seg`
-`L298, velRecta 190, velCurva 190, velAfuera 50, velFreno 40, delayFreno na, kP 1/7, kD 35 -- 19.4 seg` "prolijo"
+`L298, velRecta 190, velCurva 190, velAfuera 50, velFreno 40, delayFreno na, kP 1/7, kD 38 -- 19.4 seg` "prolijo"
+`L298, velRecta 240, velCurva 180, velAfuera 50, velFreno 40, delayFreno na, kP 1/7, kD 38 -- 18.8 seg` 
