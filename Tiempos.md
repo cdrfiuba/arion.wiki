@@ -4,6 +4,7 @@
 
 `L298, velRecta 180, velCurva 180, velAfuera 50, velFreno 30, delayFreno na, kP 1/7, kD 35 -- 16.0 seg`
 `L298, velRecta 210, velCurva 210, velAfuera 50, velFreno 40, delayFreno na, kP 1/7, kD 35 -- 13.8 seg`
+`L298, velRecta 230, velCurva 230, velAfuera 30, velFreno 60, delayFreno na, kP 1/7, kD 35 -- 14.5 seg` 
 
 ### En pista armada mediana (3 vueltas)
 
