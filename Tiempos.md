@@ -2,8 +2,8 @@
 
 ### En pista circular pequeña (5 vueltas)
 
-`velRecta 180, velCurva 180, velAfuera 50, velFreno 30, delayFreno na, kP 1/7, kD 35 -- 16.0 seg`
+`L298, velRecta 180, velCurva 180, velAfuera 50, velFreno 30, delayFreno na, kP 1/7, kD 35 -- 16.0 seg`
 
 ### En pista armada mediana (3 vueltas)
 
-`velRecta 140, velCurva 210, velAfuera 50, velFreno 20, delayFreno 40, kP 1/7, kD 19 -- 15.8 seg`
+`HG7881, velRecta 140, velCurva 210, velAfuera 50, velFreno 20, delayFreno 40, kP 1/7, kD 19 -- 15.8 seg`
