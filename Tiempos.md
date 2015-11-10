@@ -10,6 +10,8 @@
 
 ### En pista armada mediana (3 vueltas)
 
+Todos estos valores tienen una varianza de 1,5s por la batería.
+
 `delayFreno 40, kP 1/7`  
 `HG7881, velRecta 210, velCurva 140, velAfuera 50, velFrenoRecta 20, velFrenoCurva 20, kD 19 -- 15.8 seg` "versión int"  
 `L298, velRecta 210, velCurva 210, velAfuera 50, velFrenoRecta 40, velFrenoCurva 40, kD 35 -- 17.7 seg`  
@@ -20,3 +22,9 @@
 `L298, velRecta 210, velCurva 210, velAfuera 50, velFrenoRecta 0, velFrenoCurva 40, kD 35 -- 17.9 seg`  
 `L298, velRecta 240, velCurva 210, velAfuera 50, velFrenoRecta 0, velFrenoCurva 70, kD 35 -- 16.8 seg`  
 `L298, velRecta 255, velCurva 210, velAfuera 50, velFrenoRecta 0, velFrenoCurva 40, kD 35 -- 17.7 seg` "tiempos por recta"  
+
+
+### Controlando batería
+
+`HG7881, velRecta 156, velCurva 156, velAfuera 50, velFrenoRecta 0, velFrenoCurva 40, kD 35, batt 770 -- 16.8 seg`  
+
