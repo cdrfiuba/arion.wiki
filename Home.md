@@ -2,6 +2,8 @@
 
 Arión es un seguidor de líneas basado en la categoría Micromouse.
 
+[![Arión Noviembre 2015](https://i.imgur.com/F9jMNrTm.jpg)](https://i.imgur.com/F9jMNrT.jpg)
+
 # Documentación general
 
 Disponible en [la página del Club de Robótica](http://www.clubderobotica.com.ar/johnny5/doc/Arion.pdf).
