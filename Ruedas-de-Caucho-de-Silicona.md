@@ -1,11 +1,11 @@
 Ruedas de Caucho de Silicona
 ============================
 
-En MoldeRuedaCaucho.scad está el molde para imprimir. Son dos partes: una exterior y una interior. Una vez unidas con un tornillo en el medio, se puede usar la pieza para depositarle Caucho de Silicona, y así armar cubiertas para ruedas.
+En [CAD/MoldeRuedaCaucho.scad](https://github.com/cdrfiuba/arion/blob/master/CAD/MoldeRuedaCaucho.scad) está el molde para imprimir. Son dos partes: una exterior y una interior. Una vez unidas con un tornillo en el medio, se puede usar la pieza para depositarle Caucho de Silicona, y así armar cubiertas para ruedas.
 
 [![Volcando caucho en el molde](http://i.imgur.com/vXvsreQm.jpg)](i.imgur.com/vXvsreQ.jpg)
 
-Para preparar el caucho se lo debe mezclar con 5% de catalizador (al menos), tratando de hacer una mezcla bien homogénea. Luego hay que volcarlo lentamente sobre el mismo punto hasta llenar el recipiente. El caucho luego de ser vulcanizado tiene un tiempo de curado de 24 hs (a temperaturas superiores a 16°C), o 12 hs en un horno de 50~55°C. Una vez endurecido, se puede sacar del molde. El material resultante es firme pero flexible.
+Para preparar el caucho se lo debe mezclar con 5% de catalizador (al menos), tratando de hacer una mezcla bien homogénea. Luego hay que volcarlo lentamente sobre el mismo lugar hasta llenar el recipiente. El caucho luego de ser vulcanizado tiene un tiempo de curado de 24 hs (a temperaturas superiores a 16°C), o 12 hs en un horno de 50~55°C. Una vez endurecido, se puede sacar del molde. El material resultante es firme pero flexible.
 
 [![Volcando caucho en el molde](http://i.imgur.com/hfDC318m.jpg)](http://i.imgur.com/hfDC318.jpg)
 
