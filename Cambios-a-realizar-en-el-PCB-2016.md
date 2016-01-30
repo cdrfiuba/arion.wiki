@@ -5,7 +5,8 @@
 4. Agregar capacitor electrolítico en la alimentación de la batería.
 5. Pistas grandes para la alimentación del puente H.
 6. Agregar agujeros para tener 2 ball-casters.
-7. Regular la tensión de la batería que va al puente H (idea: usar 2 reguladores SMD en paralelo).
+7. Regular la tensión de la batería que va al puente H (usar [LM1084](http://www.ti.com/lit/ds/symlink/lm1084.pdf): ajustable, 5A, 1.3V caída).
+8. Eliminar los calados en el costado de la placa, de forma que las ruedas no choquen con nada (revisar ancho total del robot).
 
 #Cambios Pequeños:
 1. Dejar accesible el switch de encendido.
