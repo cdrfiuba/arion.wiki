@@ -3,7 +3,7 @@
 2. Integrar el microcontrolador en la placa del robot.
 3. Incorporar un sensor para medir la presencia de una curva (simétrico o asimétrico?)
 4. Pistas grandes para la alimentación del puente H.
-5. Agregar agujeros para tener 2 ball-casters.
+5. Agregar agujeros para tener 2 ball-casters. (Contemplar que los ball-casters metálicos pensan 9g c/u)
 6. Agregar 2 conectores de batería para 2 o 3 celdas. Sino se usa se "jumpea".
 7. Regular la tensión de la batería que va al puente H (usar [LM1084](http://www.ti.com/lit/ds/symlink/lm1084.pdf): ajustable, 5A, 1.3V caída). La tensión regulable (6V o 9V) depende de la cantidad de celdas y se elige con un jumper.
 8. Eliminar los calados en el costado de la placa, de forma que las ruedas no choquen con nada (revisar ancho total del robot).
