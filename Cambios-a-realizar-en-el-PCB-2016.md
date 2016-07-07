@@ -9,6 +9,7 @@
 8. Eliminar los calados en el costado de la placa, de forma que las ruedas no choquen con nada (revisar ancho total del robot).
 9. Agregar encoders de motores.
 10. Agregar agujeros para tornillos de agarre de placa de sensores laterales, o evaluar posibilidad de reusar agujeros de ball-casters.
+11. Agregar cristal en placa.
 
 # Cambios Pequeños:
 1. Dejar accesible el switch de encendido.
