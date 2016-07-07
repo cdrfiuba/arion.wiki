@@ -18,6 +18,7 @@
 4. Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
 5. Ver que los conectores de los motores no tapen los botones.
 6. Agregar el logo del club en algún lugar de la placa.
+7. Ubicar botones en lugares donde se pueda hacer presión.
 
 # Otros ajustes
 1. Definir baterías, 2S + 1S, o 3S.
@@ -26,3 +27,4 @@
 4. Diseñar e imprimir placa de sensores laterales en PLA, con cuencos para componentes y cables, de manera que quede prolijo.
 5. Definir si la placa de sensores laterales también servirá para poner el velcro de sujeción de baterías.
 6. Decidir qué hacer con Arión Libre. Tratar de incorporarle los encoders Pololu completos.
+7. Evaluar usar un botón más pequeño para el reset.
