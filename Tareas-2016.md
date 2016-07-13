@@ -1,0 +1,70 @@
+# Pendiente componentes
+* Ver si consiguen dual XOR SMD para aprovechar full resolution de encoders.  
+  (si no llega la muestra de Texas, usamos un solo canal y lo puenteamos en el PCB)
+* Ver si se consiguen 2mm-pitch connector to the board (hembra y macho).
+* WARNING: la placa comercial es KIT !!! (habría que hacer una propia, probablemente desoldar y resoldar porque no se consigue fácilmente los transistores de efecto hall).
+* Conseguir un botón confiable, o aceptar usar los comunes.
+
+# Pendiente esquemático
+* esquemático final listo para el 22/07.
+* Aplicar modificaciones: PC5 ahora es Sensor7, PB6 y PB7 son XTAL1 y XTAL2, PD1 comparte TX y BotonExtra (ex-Boton3), PD2 (INT0) y PD3 (INT1) ahora son EncoderM1 y EncoderM2, PD7 ahora es Boton2, Habilitador2 y Led4 ya no existen. Cambios de lugar de motores.
+* Ver si hay que recalcular el pullup de BotonExtra (para que no interfiera en TX).  
+  (ese es el boton que usamos si rompe el boton 1)
+* Agregar 2 headers de 4x1 para los encoders (VCC, GND, A, B).
+* Hacer cuenta con Reg104-5 para saber si se banca disipar 12.6V a 5V.
+* Verificar tensión de regulación de los motores 6V (calculo del divisor del Reg-ADJ).
+* Calcular R_ISENSE para que dé 1,7 ~ 2 A con los puentes en paralelo  
+  (la actual del esquemático de 200m provoca que se limite a 1A)  
+  (si no se usa o no se consigue, xISEN puede ir directo a GND.)
+* Agregar encoders de motores.
+* Agregar XTAL 16MHz.
+
+# Pendiente PCB
+* Botones todos adelante para que se pueda presionar contra los ball-casters y no haga willie como antes.
+* Pistas grandes para la alimentación del puente H.
+* Agregar agujeros para tener 2 ball-casters (contemplar que los ball-casters metálicos pensan 9g c/u).
+* Dejar accesible el switch de encendido.
+* Ver que los conectores de los motores no tapen los botones.
+* Agregar el logo del Club en algún lugar de la placa.
+* Ubicar botones en lugares donde se pueda hacer presión.
+
+# Pendiente diseño / impresión 3D
+* Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
+* Soportes de motores: cambiar la orientación de impresión.
+* Diseñar e imprimir placa de sensores laterales en PLA, con cuencos para componentes y cables, de manera que quede prolijo.
+
+# Pendiente varios
+* Pensar cómo sujetar la batería para que quede en un lugar fijo siempre (posible velcro). Nico tiene velcro adhesivo.
+* Decidir qué hacer con Arión Libre. Tratar de incorporarle los encoders Pololu completos.
+* Definir si la placa de sensores laterales también servirá para poner el velcro de sujeción de baterías.
+* Hacer prueba de motores de 10:1 HP con ruedas chicas 6V y 9V (límite 22/07).  
+  (quizás usar puente H kit, si le da la corriente, o el módulo Puente H del CDR)  
+  (quizás ya soldar encoders kit a motores para Arión Libre)
+* En base a pruebas de motores, ver qué baterías comprar.
+
+# Pendiente software
+* Analizar optimizaciones de lectura de sensores: ADC Clock Prescaler en 64 en vez de 128, conversión de ADC de 8 bits en vez de 10 bits, apagado prematuro de Habilitador1 durante conversión ADC para mejorar el duty cycle.
+* Hacer código para nueva versión.
+
+# Decisiones
+* Una sola batería: 2S o 3S, depende de qué baterías consigamos.
+* Conector de batería unico, aunque se use 2S + 1S (habrá que hacer un adaptador).
+* Regular la tensión de motores con LM1084 (aunque a futuro con encoders no sea necesario).
+* Usar botoncito chico para RESET. Ojo: footprint reset es mas chico (martin lleva el viernes para probar unos que tiene).
+* Usar 2 sensores laterales usando 2 brazos móviles PLA (2 tornillos).
+* Usar 2 salidas PWMs para motores que no usen timer0 (OC0A y OC0B): xIN1 tiene que ser PWM y xIN2 tiene que ser digital para tener Reverse PWM Slow Decay (freno en reversa).
+* Quitado led4 de esquemático.
+* Definir posición y cantidad de sensores laterales (1 o 2). DECISIÓN: 2.
+* Definir baterías, 2S + 1S, o 3S. Si se usa 2S + 1S, es cuestionable que unas celdas consuman más que otras, por lo que hay que encontrar una solución. DECISIÓN: No usar más de una batería.
+* Definir método de conexionado entre placa de sensores laterales y placa principal. DECISIÓN: pines hembra, pines macho, cables.
+* Evaluar usar un único pin con un transistor a modo de ENABLE de los sensores, para minimizar su consumo. Si la corriente no alcanza porque no se consigue un transistor que maneje corrientes copadas, drivear 2 transistores con 1 solo pin. DECISIÓN: se usa 1 pin, quizás con 2 transistores. El duty cycle de consumo de sensores es de 60%.
+* Evaluar usar un botón más pequeño para el reset. DECISIÓN: se usa botón chico para reset.
+
+# Terminado
+* Boton1 y Boton2 son largada y calibración.
+* Integrar el puente H en la placa del robot.
+* Integrar el microcontrolador en la placa del robot.
+* Incorporar un sensor para medir la presencia de una curva (simétrico o asimétrico?).
+* Regular la tensión de la batería que va al puente H (usar LM1084: ajustable, 5A, 1.3V caída). La tensión regulable (6V o 9V) depende de la cantidad de celdas y se elige con un jumper.
+* Eliminar los calados en el costado de la placa, de forma que las ruedas no choquen con nada (revisar ancho total del robot).
+* Agregar agujeros para tornillos de agarre de placa de sensores laterales, o evaluar posibilidad de reusar agujeros de ball-casters.
