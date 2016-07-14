@@ -46,6 +46,17 @@
 * Analizar optimizaciones de lectura de sensores: ADC Clock Prescaler en 64 en vez de 128, conversión de ADC de 8 bits en vez de 10 bits, apagado prematuro de Habilitador1 durante conversión ADC para mejorar el duty cycle.
 * Hacer código para nueva versión.
 
+# Pendiente Arión Libre
+* Ser plataforma de pruebas para Arión LNR.
+* Sacar el regulador de tensión 7809 de los motores.
+* Sacar segunda batería, usar sólo una de 2S.
+* Reemplazar motores por 10:1 HP.
+* Usar L298 con disipador (las baterías entregan ~7.4 a 8.4V, que restado 1.3V de caída da ~6.1 a 7.1V para los motores)
+* Si alcanzan los pines, poner encoders.
+* Con encoders, hacer algoritmo de control para ir a velocidad constante independiente de la tensión de la batería.
+* Con encoders y velocidad constante, conocer distancias entre marcas de curva/recta.
+* Con distancias entre marcas de curva/recta, hacer algoritmo de control para optimización de velocidades por tramo.
+
 # Decisiones
 * Una sola batería: 2S o 3S, depende de qué baterías consigamos.
 * Conector de batería unico, aunque se use 2S + 1S (habrá que hacer un adaptador).
