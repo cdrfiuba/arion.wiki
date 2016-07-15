@@ -7,17 +7,17 @@
 
 # Pendiente esquemático
 * esquemático final listo para el 22/07.
-* Aplicar modificaciones: PC5 ahora es Sensor7, PB6 y PB7 son XTAL1 y XTAL2, PD1 comparte TX y BotonExtra (ex-Boton3), PD2 (INT0) y PD3 (INT1) ahora son EncoderM1 y EncoderM2, PD7 ahora es Boton2, Habilitador2 y Led4 ya no existen. Cambios de lugar de motores.
-* Ver si hay que recalcular el pullup de BotonExtra (para que no interfiera en TX).  
+* (HECHO) Aplicar modificaciones: PC5 ahora es Sensor7, PB6 y PB7 son XTAL1 y XTAL2, PD1 comparte TX y BotonExtra (ex-Boton3), PD2 (INT0) y PD3 (INT1) ahora son EncoderM1 y EncoderM2, PD7 ahora es Boton2, Habilitador2 y Led4 ya no existen. Cambios de lugar de motores.
+* (HECHO) Ver si hay que recalcular el pullup de BotonExtra (para que no interfiera en TX).  
   (ese es el boton que usamos si rompe el boton 1)
-* Agregar 2 headers de 4x1 para los encoders (VCC, GND, A, B).
-* Hacer cuenta con Reg104-5 para saber si se banca disipar 12.6V a 5V.
-* Verificar tensión de regulación de los motores 6V (calculo del divisor del Reg-ADJ).
-* Calcular R_ISENSE para que dé 1,7 ~ 2 A con los puentes en paralelo  
-  (la actual del esquemático de 200m provoca que se limite a 1A)  
+* (HECHO) Agregar 2 X-OR y 2 headers de 4x1 para los encoders (VCC, A, B, GND).
+* (HECHO) Hacer cuenta con Reg104-5 para saber si se banca disipar 12.6V a 5V. Llega máximo a 70°C.
+* Verificar tensión de regulación lm1084 de los motores 6V (calculo del divisor del Reg-ADJ).
+* (HECHO) Calcular R_ISENSE para que dé 1,7 ~ 2 A con los puentes en paralelo  
+  (la actual del esquemático de 200m provoca que se limite a 1A)
   (si no se usa o no se consigue, xISEN puede ir directo a GND.)
-* Agregar encoders de motores.
-* Agregar XTAL 16MHz.
+* (HECHO) Agregar XTAL 16MHz.
+* (HECHO) Borrar conector doble batería.
 
 # Pendiente PCB
 * Botones todos adelante para que se pueda presionar contra los ball-casters y no haga willie como antes.
