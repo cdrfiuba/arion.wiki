@@ -1,9 +1,11 @@
 # Pendiente componentes
-* Ver si consiguen dual XOR SMD para aprovechar full resolution de encoders.  
+* (HECHO) Ver si consiguen dual XOR SMD para aprovechar full resolution de encoders.  
   (si no llega la muestra de Texas, usamos un solo canal y lo puenteamos en el PCB)
+* Encargar en texas el SN74LVC2G86 (los 2 encapsulados que tienen muestras y no son BGA).
 * Ver si se consiguen 2mm-pitch connector to the board (hembra y macho).
 * WARNING: la placa comercial es KIT !!! (habría que hacer una propia, probablemente desoldar y resoldar porque no se consigue fácilmente los transistores de efecto hall).
 * Conseguir un botón confiable, o aceptar usar los comunes.
+
 
 # Pendiente esquemático
 * esquemático final listo para el 22/07.
