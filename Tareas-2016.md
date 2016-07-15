@@ -31,7 +31,8 @@
 * Ver que los conectores de los motores no tapen los botones.
 * Agregar el logo del Club en algún lugar de la placa.
 * Ubicar botones en lugares donde se pueda hacer presión.
-* Crear componente de ball caster.
+* (HECHO) Crear componente de ball caster.
+* Revisar footprint que consigamos de la XOR
 
 # Pendiente diseño / impresión 3D
 * Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
