@@ -15,9 +15,11 @@
 * Verificar tensión de regulación lm1084 de los motores 6V (calculo del divisor del Reg-ADJ).
 * (HECHO) Calcular R_ISENSE para que dé 1,7 ~ 2 A con los puentes en paralelo  
   (la actual del esquemático de 200m provoca que se limite a 1A)
+  R_ISENSE = 0,36 ohm (0,5 W), o sea no va.
   (si no se usa o no se consigue, xISEN puede ir directo a GND.)
 * (HECHO) Agregar XTAL 16MHz.
 * (HECHO) Borrar conector doble batería.
+* (HECHO) Crear componente de ball caster.
 
 # Pendiente PCB
 * Botones todos adelante para que se pueda presionar contra los ball-casters y no haga willie como antes.
@@ -27,11 +29,13 @@
 * Ver que los conectores de los motores no tapen los botones.
 * Agregar el logo del Club en algún lugar de la placa.
 * Ubicar botones en lugares donde se pueda hacer presión.
+* Crear componente de ball caster.
 
 # Pendiente diseño / impresión 3D
 * Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
 * Soportes de motores: cambiar la orientación de impresión.
 * Diseñar e imprimir placa de sensores laterales en PLA, con cuencos para componentes y cables, de manera que quede prolijo.
+* Agregar patín en la pieza que soporta sensor curva, para evitar que el mismo toque el piso
 
 # Pendiente varios
 * Pensar cómo sujetar la batería para que quede en un lugar fijo siempre (posible velcro). Nico tiene velcro adhesivo.
