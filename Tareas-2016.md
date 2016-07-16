@@ -26,7 +26,7 @@
 # Pendiente PCB
 * Botones todos adelante para que se pueda presionar contra los ball-casters y no haga willie como antes.
 * Pistas grandes para la alimentación del puente H.
-* Agregar agujeros para tener 2 ball-casters (contemplar que los ball-casters metálicos pensan 9g c/u).
+* (HECHO) Agregar agujeros para tener 2 ball-casters (contemplar que los ball-casters metálicos pensan 9g c/u).
 * Dejar accesible el switch de encendido.
 * Ver que los conectores de los motores no tapen los botones.
 * Agregar el logo del Club en algún lugar de la placa.
