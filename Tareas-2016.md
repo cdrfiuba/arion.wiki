@@ -17,7 +17,7 @@
 * Verificar tensión de regulación lm1084 de los motores 6V (calculo del divisor del Reg-ADJ).
 * (HECHO) Calcular R_ISENSE para que dé 1,7 ~ 2 A con los puentes en paralelo  
   (la actual del esquemático de 200m provoca que se limite a 1A)
-  R_ISENSE = 0,36 ohm (0,5 W), o sea no va.
+  R_ISENSE = 0,1 ohm (0,5 W), o sea no va.
   (si no se usa o no se consigue, xISEN puede ir directo a GND.)
 * (HECHO) Agregar XTAL 16MHz.
 * (HECHO) Borrar conector doble batería.
