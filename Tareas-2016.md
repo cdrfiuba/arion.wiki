@@ -1,14 +1,14 @@
 # Pendiente componentes
 * (HECHO) Ver si consiguen dual XOR SMD para aprovechar full resolution de encoders.  
   (si no llega la muestra de Texas, usamos un solo canal y lo puenteamos en el PCB)
-* Encargar en texas el SN74LVC2G86 (los 2 encapsulados que tienen muestras y no son BGA).
+* (HECHO) Encargar en texas el SN74LVC2G86 (los 2 encapsulados que tienen muestras y no son BGA).
 * Ver si se consiguen 2mm-pitch connector to the board (hembra y macho).
 * WARNING: la placa comercial es KIT !!! (habría que hacer una propia, probablemente desoldar y resoldar porque no se consigue fácilmente los transistores de efecto hall).
 * Conseguir un botón confiable, o aceptar usar los comunes.
 
 
 # Pendiente esquemático
-* esquemático final listo para el 22/07.
+* (HECHO) esquemático final listo para el 22/07.
 * (HECHO) Aplicar modificaciones: PC5 ahora es Sensor7, PB6 y PB7 son XTAL1 y XTAL2, PD1 comparte TX y BotonExtra (ex-Boton3), PD2 (INT0) y PD3 (INT1) ahora son EncoderM1 y EncoderM2, PD7 ahora es Boton2, Habilitador2 y Led4 ya no existen. Cambios de lugar de motores.
 * (HECHO) Ver si hay que recalcular el pullup de BotonExtra (para que no interfiera en TX).  
   (ese es el boton que usamos si rompe el boton 1)
@@ -24,42 +24,44 @@
 * (HECHO) Crear componente de ball caster.
 
 # Pendiente PCB
-* Botones todos adelante para que se pueda presionar contra los ball-casters y no haga willie como antes.
-* Pistas grandes para la alimentación del puente H.
+* (HECHO) Botones todos adelante para que se pueda presionar contra los ball-casters y no haga willie como antes.
+* (HECHO) Pistas grandes para la alimentación del puente H.
 * (HECHO) Agregar agujeros para tener 2 ball-casters (contemplar que los ball-casters metálicos pensan 9g c/u).
-* Dejar accesible el switch de encendido.
-* Ver que los conectores de los motores no tapen los botones.
+* (HECHO) Dejar accesible el switch de encendido.
+* (HECHO) Ver que los conectores de los motores no tapen los botones.
 * Agregar el logo del Club en algún lugar de la placa.
-* Ubicar botones en lugares donde se pueda hacer presión.
+* (HECHO) Ubicar botones en lugares donde se pueda hacer presión.
 * (HECHO) Crear componente de ball caster.
-* Revisar footprint que consigamos de la XOR
+* (HECHO) Revisar footprint que consigamos de la XOR
 
 # Pendiente diseño / impresión 3D
 * Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
 * Soportes de motores: cambiar la orientación de impresión.
 * Diseñar e imprimir placa de sensores laterales en PLA, con cuencos para componentes y cables, de manera que quede prolijo.
-* Agregar patín en la pieza que soporta sensor curva, para evitar que el mismo toque el piso
+* Agregar patín en la pieza que soporta sensor curva, para evitar que el mismo toque el piso.
+* Agregar agujeros motores en pieza impresa.
 
 # Pendiente varios
 * Pensar cómo sujetar la batería para que quede en un lugar fijo siempre (posible velcro). Nico tiene velcro adhesivo.
-* Decidir qué hacer con Arión Libre. Tratar de incorporarle los encoders Pololu completos.
+* (HECHO) Decidir qué hacer con Arión Libre. Tratar de incorporarle los encoders Pololu completos.
 * Definir si la placa de sensores laterales también servirá para poner el velcro de sujeción de baterías.
-* Hacer prueba de motores de 10:1 HP con ruedas chicas 6V y 9V (límite 22/07).  
+* (HECHO) Hacer prueba de motores de 10:1 HP con ruedas chicas 6V y 9V (límite 22/07).  
   (quizás usar puente H kit, si le da la corriente, o el módulo Puente H del CDR)  
   (quizás ya soldar encoders kit a motores para Arión Libre)
-* En base a pruebas de motores, ver qué baterías comprar.
+* (HECHO) En base a pruebas de motores, ver qué baterías comprar.
 
 # Pendiente software
 * Analizar optimizaciones de lectura de sensores: ADC Clock Prescaler en 64 en vez de 128, conversión de ADC de 8 bits en vez de 10 bits, apagado prematuro de Habilitador1 durante conversión ADC para mejorar el duty cycle.
 * Hacer código para nueva versión.
+* Posible mejora: cuando se pasas a modo curva, por 200 ms poner `velocidadFrenoCurva = 200` para que frene mucho sin afectar la velocidad general de la curva.
 
 # Pendiente Arión Libre
 * Ser plataforma de pruebas para Arión LNR.
-* Sacar el regulador de tensión 7809 de los motores.
-* Sacar segunda batería, usar sólo una de 2S.
-* Reemplazar motores por 10:1 HP.
-* Usar L298 con disipador (las baterías entregan ~7.4 a 8.4V, que restado 1.3V de caída da ~6.1 a 7.1V para los motores)
-* Si alcanzan los pines, poner encoders.
+* (HECHO) Sacar el regulador de tensión 7809 de los motores.
+* (HECHO) Sacar segunda batería, usar sólo una de 2S.
+* (HECHO) Reemplazar motores por 10:1 HP.
+* (HECHO) Usar L298 con disipador (las baterías entregan ~7.4 a 8.4V, que restado 1.3V de caída da ~6.1 a 7.1V para los motores)
+* (HECHO) Si alcanzan los pines, poner encoders.
 * Con encoders, hacer algoritmo de control para ir a velocidad constante independiente de la tensión de la batería.
 * Con encoders y velocidad constante, conocer distancias entre marcas de curva/recta.
 * Con distancias entre marcas de curva/recta, hacer algoritmo de control para optimización de velocidades por tramo.
