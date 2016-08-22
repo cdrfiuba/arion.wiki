@@ -6,7 +6,6 @@
 * WARNING: la placa comercial es KIT !!! (habría que hacer una propia, probablemente desoldar y resoldar porque no se consigue fácilmente los transistores de efecto hall).
 * Conseguir un botón confiable, o aceptar usar los comunes.
 
-
 # Pendiente esquemático
 * (HECHO) esquemático final listo para el 22/07.
 * (HECHO) Aplicar modificaciones: PC5 ahora es Sensor7, PB6 y PB7 son XTAL1 y XTAL2, PD1 comparte TX y BotonExtra (ex-Boton3), PD2 (INT0) y PD3 (INT1) ahora son EncoderM1 y EncoderM2, PD7 ahora es Boton2, Habilitador2 y Led4 ya no existen. Cambios de lugar de motores.
@@ -32,14 +31,15 @@
 * Agregar el logo del Club en algún lugar de la placa.
 * (HECHO) Ubicar botones en lugares donde se pueda hacer presión.
 * (HECHO) Crear componente de ball caster.
-* (HECHO) Revisar footprint que consigamos de la XOR
+* (HECHO) Revisar footprint que consigamos de la XOR.
+* Agregar agujeros motores en pieza impresa.
 
 # Pendiente diseño / impresión 3D
 * Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
 * Soportes de motores: cambiar la orientación de impresión.
 * Diseñar e imprimir placa de sensores laterales en PLA, con cuencos para componentes y cables, de manera que quede prolijo.
 * Agregar patín en la pieza que soporta sensor curva, para evitar que el mismo toque el piso.
-* Agregar agujeros motores en pieza impresa.
+* Imprimir soporte para motores pololu (cambiando el sentido para que no se delamine), el espaciador, llantas (las haría 1 o 2mm más de diámetro) para que haga más presión a la goma.
 
 # Pendiente varios
 * Pensar cómo sujetar la batería para que quede en un lugar fijo siempre (posible velcro). Nico tiene velcro adhesivo.
