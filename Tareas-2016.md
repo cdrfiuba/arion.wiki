@@ -32,15 +32,17 @@
 * (HECHO) Ubicar botones en lugares donde se pueda hacer presión.
 * (HECHO) Crear componente de ball caster.
 * (HECHO) Revisar footprint que consigamos de la XOR.
-* Agregar agujeros motores en pieza impresa.
-* Agrandar agujeros de botones microswitch.
+* (HECHO) Agregar agujeros motores en pieza impresa.
+*  Agrandar agujeros de botones microswitch.
 
 # Pendiente diseño / impresión 3D
 * Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
-* Soportes de motores: cambiar la orientación de impresión.
+* (HECHO) Soportes de motores: cambiar la orientación de impresión.
 * Diseñar e imprimir placa de sensores laterales en PLA, con cuencos para componentes y cables, de manera que quede prolijo.
 * Agregar patín en la pieza que soporta sensor curva, para evitar que el mismo toque el piso.
-* Imprimir soporte para motores pololu (cambiando el sentido para que no se delamine), el espaciador, llantas (las haría 1 o 2mm más de diámetro) para que haga más presión a la goma.
+* (HECHO) Imprimir soporte para motores pololu (cambiando el sentido para que no se delamine).
+* (HECHO) Imprimir el espaciador.
+* (HECHO) Imprimir llantas (las haría 1 o 2mm más de diámetro) para que haga más presión a la goma.
 
 # Pendiente varios
 * Pensar cómo sujetar la batería para que quede en un lugar fijo siempre (posible velcro). Nico tiene velcro adhesivo.
