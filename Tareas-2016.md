@@ -33,6 +33,7 @@
 * (HECHO) Crear componente de ball caster.
 * (HECHO) Revisar footprint que consigamos de la XOR.
 * Agregar agujeros motores en pieza impresa.
+* Agrandar agujeros de botones microswitch.
 
 # Pendiente diseño / impresión 3D
 * Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
