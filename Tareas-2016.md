@@ -56,7 +56,7 @@
 # Pendiente software
 * Analizar optimizaciones de lectura de sensores: ADC Clock Prescaler en 64 en vez de 128, conversión de ADC de 8 bits en vez de 10 bits, apagado prematuro de Habilitador1 durante conversión ADC para mejorar el duty cycle.
 * Hacer código para nueva versión.
-* Posible mejora: cuando se pasas a modo curva, por 200 ms poner `velocidadFrenoCurva = 200` para que frene mucho sin afectar la velocidad general de la curva.
+* (HECHO) Posible mejora: cuando se pasas a modo curva, por 200 ms poner `velocidadFrenoCurva = 200` para que frene mucho sin afectar la velocidad general de la curva.
 
 # Pendiente Arión Libre
 * Ser plataforma de pruebas para Arión LNR.
@@ -66,7 +66,7 @@
 * (HECHO) Usar L298 con disipador (las baterías entregan ~7.4 a 8.4V, que restado 1.3V de caída da ~6.1 a 7.1V para los motores)
 * (HECHO) Si alcanzan los pines, poner encoders.
 * Con encoders, hacer algoritmo de control para ir a velocidad constante independiente de la tensión de la batería.
-* Con encoders y velocidad constante, conocer distancias entre marcas de curva/recta.
+* (HECHO) Con encoders y velocidad constante, conocer distancias entre marcas de curva/recta.
 * Con distancias entre marcas de curva/recta, hacer algoritmo de control para optimización de velocidades por tramo.
 
 # Decisiones
