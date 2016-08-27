@@ -22,7 +22,7 @@
 * (HECHO) Borrar conector doble batería.
 * (HECHO) Crear componente de ball caster.
 
-# Pendiente PCB
+# PCB Diseño
 * (HECHO) Botones todos adelante para que se pueda presionar contra los ball-casters y no haga willie como antes.
 * (HECHO) Pistas grandes para la alimentación del puente H.
 * (HECHO) Agregar agujeros para tener 2 ball-casters (contemplar que los ball-casters metálicos pensan 9g c/u).
@@ -34,6 +34,21 @@
 * (HECHO) Revisar footprint que consigamos de la XOR.
 * (HECHO) Agregar agujeros motores en pieza impresa.
 *  Agrandar agujeros de botones microswitch.
+
+# PCB Impreso
+* Agrega agujeros para soporte de los motores.
+* Arreglar orientacion del sensor central.
+* Agregar capacitor en el segundo puente h (10u, solo uno de los puentes tiene).
+* Corregir capacitor en reg104 para la pata de Noise Reduction (está directo a gnd, cosa que no funciona).
+* Comer alrededor de todos los agujeros de la placa (para evitar cortos con los tornillos/tuercas).
+* Convertir plano de VCC en plano de GND.
+* Agregar el reset para el puerto serie.
+* Modificar los pines en el esquematico del componente del puente H (estan invertidos los pines 15 y 16).
+* Modificar los botones para que se ajusten al componente real (diseñar nuevo footprint).
+* Revisar regulador LM1084, no regula a la tensión esperada (dá 4,8V en lugar de los 6 calculados).
+
+
+
 
 # Pendiente diseño / impresión 3D
 * Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
