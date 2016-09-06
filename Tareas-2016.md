@@ -47,9 +47,6 @@
 * Modificar los botones para que se ajusten al componente real (diseñar nuevo footprint).
 * Revisar regulador LM1084, no regula a la tensión esperada (dá 4,8V en lugar de los 6 calculados).
 
-
-
-
 # Pendiente diseño / impresión 3D
 * Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
 * (HECHO) Soportes de motores: cambiar la orientación de impresión.
@@ -72,6 +69,8 @@
 * Analizar optimizaciones de lectura de sensores: ADC Clock Prescaler en 64 en vez de 128, conversión de ADC de 8 bits en vez de 10 bits, apagado prematuro de Habilitador1 durante conversión ADC para mejorar el duty cycle.
 * Hacer código para nueva versión.
 * (HECHO) Posible mejora: cuando se pasas a modo curva, por 200 ms poner `velocidadFrenoCurva = 200` para que frene mucho sin afectar la velocidad general de la curva.
+* Evaluar si leer ADC en forma asíncrona.
+* Subir frecuencia de PWM, cambiando el prescaler del Timer1: `TCCR1B = (0 << CS12) | (1 << CS11) | ( 0 << CS10);`. El default es 0b011, y pasaría a 0b010. La frecuencia debería pasar de 512Hz a 4096Hz.
 
 # Pendiente Arión Libre
 * Ser plataforma de pruebas para Arión LNR.
