@@ -71,17 +71,19 @@
 * (HECHO) Posible mejora: cuando se pasas a modo curva, por 200 ms poner `velocidadFrenoCurva = 200` para que frene mucho sin afectar la velocidad general de la curva.
 * Evaluar si leer ADC en forma asíncrona.
 * Subir frecuencia de PWM, cambiando el prescaler del Timer1: `TCCR1B = (0 << CS12) | (1 << CS11) | ( 0 << CS10);`. El default es 0b011, y pasaría a 0b010. La frecuencia debería pasar de 512Hz a 4096Hz.
+* Implementar algoritmo genético de autotuning de parámetros: medir tiempo de vuelta y guardar los valores que menor tiempo obtengan. Si entra en modo afuera, termina la iteración frenando los motores.
 
 # Pendiente Arión Libre
 * Ser plataforma de pruebas para Arión LNR.
 * (HECHO) Sacar el regulador de tensión 7809 de los motores.
 * (HECHO) Sacar segunda batería, usar sólo una de 2S.
 * (HECHO) Reemplazar motores por 10:1 HP.
-* (HECHO) Usar L298 con disipador (las baterías entregan ~7.4 a 8.4V, que restado 1.3V de caída da ~6.1 a 7.1V para los motores)
+* (CANCELADO) Usar L298 con disipador (las baterías entregan ~7.4 a 8.4V, que restado 1.3V de caída da ~6.1 a 7.1V para los motores)
 * (HECHO) Si alcanzan los pines, poner encoders.
 * Con encoders, hacer algoritmo de control para ir a velocidad constante independiente de la tensión de la batería.
 * (HECHO) Con encoders y velocidad constante, conocer distancias entre marcas de curva/recta.
 * Con distancias entre marcas de curva/recta, hacer algoritmo de control para optimización de velocidades por tramo.
+* Usar HG7881 con regulador de 6V, como un LM7806 o LM350.
 
 # Decisiones
 * Una sola batería: 2S o 3S, depende de qué baterías consigamos.
