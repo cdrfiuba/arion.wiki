@@ -48,13 +48,15 @@
 * Revisar regulador LM1084, no regula a la tensión esperada (dá 4,8V en lugar de los 6 calculados).
 
 # Pendiente diseño / impresión 3D
-* Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
+* (HECHO) Rediseñar el soporte para motores, de forma que ejerza presión hacia abajo al motor (hacerlos más cortos y resistentes).
 * (HECHO) Soportes de motores: cambiar la orientación de impresión.
 * Diseñar e imprimir placa de sensores laterales en PLA, con cuencos para componentes y cables, de manera que quede prolijo.
-* Agregar patín en la pieza que soporta sensor curva, para evitar que el mismo toque el piso.
+* (CANCELADO) Agregar patín en la pieza que soporta sensor curva, para evitar que el mismo toque el piso.
 * (HECHO) Imprimir soporte para motores pololu (cambiando el sentido para que no se delamine).
 * (HECHO) Imprimir el espaciador.
 * (HECHO) Imprimir llantas (las haría 1 o 2mm más de diámetro) para que haga más presión a la goma.
+* Rediseñar soporte motores: Hacer que los agujeros lleguen hasta arriba de todo de la pieza, para que al usar tornillos super largos la tuerca quede montada encima del soporte.
+* Enviar soportes de motor a Gise para que los imprima. Recalcular tolerancias de agujeros basado en cómo quede la impresión (agrandar o achicar según expansión o contracción del plástico).
 
 # Pendiente varios
 * Pensar cómo sujetar la batería para que quede en un lugar fijo siempre (posible velcro). Nico tiene velcro adhesivo.
