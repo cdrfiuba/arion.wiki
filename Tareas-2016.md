@@ -68,11 +68,11 @@
 * (HECHO) En base a pruebas de motores, ver qué baterías comprar.
 
 # Pendiente software
-* Analizar optimizaciones de lectura de sensores: ADC Clock Prescaler en 64 en vez de 128, conversión de ADC de 8 bits en vez de 10 bits, apagado prematuro de Habilitador1 durante conversión ADC para mejorar el duty cycle.
-* Hacer código para nueva versión.
+* (CANCELADO) Analizar optimizaciones de lectura de sensores: ADC Clock Prescaler en 64 en vez de 128, conversión de ADC de 8 bits en vez de 10 bits, apagado prematuro de Habilitador1 durante conversión ADC para mejorar el duty cycle.
+* (HECHO) Hacer código para nueva versión.
 * (HECHO) Posible mejora: cuando se pasas a modo curva, por 200 ms poner `velocidadFrenoCurva = 200` para que frene mucho sin afectar la velocidad general de la curva.
-* Evaluar si leer ADC en forma asíncrona.
-* Subir frecuencia de PWM, cambiando el prescaler del Timer1: `TCCR1B = (0 << CS12) | (1 << CS11) | ( 0 << CS10);`. El default es 0b011, y pasaría a 0b010. La frecuencia debería pasar de 512Hz a 4096Hz.
+* (HECHO) Evaluar si leer ADC en forma asíncrona. RESULTADO: ADC con interrupciones anda bien.
+* (HECHO) Subir frecuencia de PWM, cambiando el prescaler del Timer1: `TCCR1B = (0 << CS12) | (1 << CS11) | ( 0 << CS10);`. El default es 0b011, y pasaría a 0b010. La frecuencia debería pasar de 512Hz a 4096Hz.
 * Implementar algoritmo genético de autotuning de parámetros: medir tiempo de vuelta y guardar los valores que menor tiempo obtengan. Si entra en modo afuera, termina la iteración frenando los motores.
 
 # Pendiente Arión Libre
